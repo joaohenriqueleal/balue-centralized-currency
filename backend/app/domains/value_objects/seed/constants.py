@@ -1,0 +1,2 @@
+MIN_SEED_LENGTH: int = 64
+MAX_SEED_LENGTH: int = 64

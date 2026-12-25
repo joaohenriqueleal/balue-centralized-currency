@@ -28,3 +28,7 @@ def create_app():
     migrate.init_app(app=app, db=db)
 
     return app
+
+
+# models
+from app.models.wallet_model import WalletModel
