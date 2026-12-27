@@ -19,7 +19,7 @@ class Seed:
 
     @staticmethod
     def sanitize_seed(seed: str) -> str:
-        return seed.strip().lower()
+        return seed.replace(' ', '').lower()
 
     @staticmethod
     def is_seed_format_valid(seed: str) -> bool:
