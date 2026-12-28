@@ -5,10 +5,10 @@ class WalletRepositoryError(Exception):
 class WalletModelToDomainError(WalletRepositoryError):
     pass
 
-class WalletExistsBySeedError(WalletRepositoryError):
+class WalletExistsByHashedSeedError(WalletRepositoryError):
     pass
 
-class FindWalletBySeedError(WalletRepositoryError):
+class FindWalletByHashedSeedError(WalletRepositoryError):
     pass
 
 # class UpdateWalletError(WalletModelToDomainError):

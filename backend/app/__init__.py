@@ -27,8 +27,14 @@ def create_app():
     limiter.init_app(app=app)
     migrate.init_app(app=app, db=db)
 
+    # registering blueprints
+    app.register_blueprint(wallet_auth_bp)
+
     return app
 
 
 # models
 from app.models.wallet_model import WalletModel
+
+# public routes
+from app.routes.public.wallet.wallet_auth_routes import wallet_auth_bp

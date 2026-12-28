@@ -5,13 +5,13 @@ from app.domains.value_objects.entity_id.value_object import EntityId
 
 class Wallet:
 
-    def __init__(self, wallet_id: EntityId | None, hashed_seed: HashedSeed) -> None:
+    def __init__(self, hashed_seed: HashedSeed, wallet_id: EntityId | None = None) -> None:
         self.__hashed_seed: HashedSeed | None = hashed_seed
         self.__wallet_id: int = wallet_id
 
         self.__validate()
 
-    def __validate() -> None:
+    def __validate(self) -> None:
         pass
 
     @property

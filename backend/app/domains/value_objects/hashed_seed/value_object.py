@@ -21,7 +21,7 @@ class HashedSeed:
         if not sanitized_hashed_seed:
             raise HashedSeedEmptyError("hashed_seed_cannot_be_empty")
 
-        if len(sanitized_hashed_seed) != MAX_HASHED_SEED_LENGTH:
+        if len(sanitized_hashed_seed) > MAX_HASHED_SEED_LENGTH:
             raise HashedSeedTooLongError("hashed_seed_too_long")
 
         return sanitized_hashed_seed

@@ -1,7 +1,7 @@
 from abc import ABC, abstractmethod
 
 # values obejcts, entities and models
-from app.domains.value_objects.seed.value_object import Seed
+from app.domains.value_objects.hashed_seed.value_object import HashedSeed
 from app.domains.entities.wallet.entity import Wallet
 from app.models.wallet_model import WalletModel
 
@@ -9,7 +9,7 @@ from app.models.wallet_model import WalletModel
 class WalletRepositoryInterface(ABC):
 
     @abstractmethod
-    def __model_to_domain(self, model: WalletModel) -> Wallet:
+    def _model_to_domain(self, model: WalletModel) -> Wallet:
         pass
 
     @abstractmethod
@@ -17,11 +17,11 @@ class WalletRepositoryInterface(ABC):
         pass
 
     @abstractmethod
-    def find_by_seed(self, seed: Seed) -> Wallet | None:
+    def find_by_hashed_seed(self, hashed_seed: HashedSeed) -> Wallet | None:
         pass
 
     @abstractmethod
-    def exists_by_seed(self, seed: Seed) -> bool:
+    def exists_by_hashed_seed(self, hashed_seed: HashedSeed) -> bool:
         pass
 
     # @abstractmethod

@@ -12,5 +12,5 @@ class SeedHasherInterface(ABC):
         pass
 
     @abstractmethod
-    def hash(self, seed: Seed) -> Seed:
+    def hash(self, seed: Seed) -> HashedSeed:
         pass
